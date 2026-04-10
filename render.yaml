@@ -1,6 +1,7 @@
 services:
-  - type: static
+  - type: web
     name: ai-ids
+    runtime: static
     buildCommand: npm install && npm run build
     staticPublishPath: dist
     routes:
